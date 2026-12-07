@@ -1,0 +1,1097 @@
+[
+  {
+    "path": "assets/projects/mirthy-cafe/cafe-counter.webp",
+    "page": 4,
+    "caption": "Café counter and dining interior",
+    "group": "Design views",
+    "width": 2000,
+    "height": 895,
+    "crop_512": [
+      0,
+      188,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/dining-wall.webp",
+    "page": 5,
+    "caption": "Dining area and geometric wall detail",
+    "group": "Design views",
+    "width": 1001,
+    "height": 562,
+    "crop_512": [
+      264,
+      0,
+      471,
+      164
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/partition.webp",
+    "page": 5,
+    "caption": "Interior partition and shelving",
+    "group": "Design views",
+    "width": 1001,
+    "height": 573,
+    "crop_512": [
+      264,
+      174,
+      471,
+      341
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/dining.webp",
+    "page": 5,
+    "caption": "Dining interior",
+    "group": "Design views",
+    "width": 1001,
+    "height": 555,
+    "crop_512": [
+      264,
+      350,
+      471,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/lounge.webp",
+    "page": 6,
+    "caption": "Seating and lounge",
+    "group": "Design views",
+    "width": 1057,
+    "height": 589,
+    "crop_512": [
+      44,
+      0,
+      262,
+      172
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/ceiling.webp",
+    "page": 6,
+    "caption": "Sculptural ceiling and café interior",
+    "group": "Design views",
+    "width": 1057,
+    "height": 572,
+    "crop_512": [
+      44,
+      184,
+      262,
+      351
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/shelving.webp",
+    "page": 6,
+    "caption": "Shelving and seating detail",
+    "group": "Design views",
+    "width": 1173,
+    "height": 1521,
+    "crop_512": [
+      270,
+      68,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/outdoor-1.webp",
+    "page": 7,
+    "caption": "Outdoor seating and planting",
+    "group": "Landscape",
+    "width": 1144,
+    "height": 569,
+    "crop_512": [
+      276,
+      0,
+      512,
+      166
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/outdoor-2.webp",
+    "page": 7,
+    "caption": "Landscape seating view",
+    "group": "Landscape",
+    "width": 1144,
+    "height": 565,
+    "crop_512": [
+      276,
+      176,
+      512,
+      341
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/outdoor-3.webp",
+    "page": 7,
+    "caption": "Outdoor dining perspective",
+    "group": "Landscape",
+    "width": 1144,
+    "height": 548,
+    "crop_512": [
+      276,
+      352,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/floor-plan.webp",
+    "page": 5,
+    "caption": "Café floor plan with seating and service zones",
+    "group": "Plans & technical drawings",
+    "width": 1272,
+    "height": 1440,
+    "crop_512": [
+      0,
+      92,
+      263,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/plantation-plan.webp",
+    "page": 7,
+    "caption": "Landscape plantation plan with planting annotations",
+    "group": "Plans & technical drawings",
+    "width": 1318,
+    "height": 1754,
+    "crop_512": [
+      0,
+      0,
+      272,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/colour-palette.webp",
+    "page": 5,
+    "caption": "Colour palette strip",
+    "group": "Materials & concept",
+    "width": 193,
+    "height": 1755,
+    "crop_512": [
+      472,
+      0,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/material-samples.webp",
+    "page": 5,
+    "caption": "Material samples",
+    "group": "Materials & concept",
+    "width": 266,
+    "height": 665,
+    "crop_512": [
+      0,
+      89,
+      55,
+      283
+    ]
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/portfolio-p05.webp",
+    "page": 5,
+    "caption": "Original café planning and materials sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1418,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/portfolio-p06.webp",
+    "page": 6,
+    "caption": "Original café interior sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/mirthy-cafe/portfolio-p07.webp",
+    "page": 7,
+    "caption": "Original landscape sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/facade-dusk.webp",
+    "page": 8,
+    "caption": "Front façade at dusk",
+    "group": "Design views",
+    "width": 2000,
+    "height": 917,
+    "crop_512": [
+      0,
+      180,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/facade-corner.webp",
+    "page": 9,
+    "caption": "Corner perspective",
+    "group": "Design views",
+    "width": 935,
+    "height": 689,
+    "crop_512": [
+      319,
+      311,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/facade-front.webp",
+    "page": 10,
+    "caption": "Front elevation visualization",
+    "group": "Design views",
+    "width": 930,
+    "height": 918,
+    "crop_512": [
+      320,
+      244,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/stilt-plan.webp",
+    "page": 9,
+    "caption": "Stilt floor plan",
+    "group": "Plans & technical drawings",
+    "width": 819,
+    "height": 737,
+    "crop_512": [
+      4,
+      109,
+      173,
+      324
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/first-plan.webp",
+    "page": 9,
+    "caption": "First floor plan",
+    "group": "Plans & technical drawings",
+    "width": 795,
+    "height": 624,
+    "crop_512": [
+      5,
+      329,
+      169,
+      511
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/second-plan.webp",
+    "page": 9,
+    "caption": "Second floor plan",
+    "group": "Plans & technical drawings",
+    "width": 668,
+    "height": 655,
+    "crop_512": [
+      178,
+      135,
+      316,
+      326
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/third-plan.webp",
+    "page": 9,
+    "caption": "Third floor plan",
+    "group": "Plans & technical drawings",
+    "width": 673,
+    "height": 620,
+    "crop_512": [
+      178,
+      330,
+      317,
+      511
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/double-height-section.webp",
+    "page": 9,
+    "caption": "Section showing double-height north window",
+    "group": "Plans & technical drawings",
+    "width": 911,
+    "height": 671,
+    "crop_512": [
+      324,
+      112,
+      512,
+      308
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/compound-wall.webp",
+    "page": 10,
+    "caption": "Compound wall elevation, plan and section details",
+    "group": "Plans & technical drawings",
+    "width": 2000,
+    "height": 608,
+    "crop_512": [
+      0,
+      0,
+      512,
+      220
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/front-elevation.webp",
+    "page": 10,
+    "caption": "Detailed front elevation",
+    "group": "Plans & technical drawings",
+    "width": 1546,
+    "height": 997,
+    "crop_512": [
+      0,
+      221,
+      319,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/portfolio-p09.webp",
+    "page": 9,
+    "caption": "Original floor plans and section sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/nandhigama-villa/portfolio-p10.webp",
+    "page": 10,
+    "caption": "Original elevation and detailing sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/verdant-abode/courtyard.webp",
+    "page": 11,
+    "caption": "Courtyard and terracotta planters",
+    "group": "Design views",
+    "width": 2000,
+    "height": 895,
+    "crop_512": [
+      0,
+      188,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/living.webp",
+    "page": 12,
+    "caption": "Living area with traditional detailing",
+    "group": "Design views",
+    "width": 1211,
+    "height": 661,
+    "crop_512": [
+      262,
+      158,
+      512,
+      351
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/reading-niche.webp",
+    "page": 15,
+    "caption": "Second-floor seating and mural",
+    "group": "Design views",
+    "width": 979,
+    "height": 1216,
+    "crop_512": [
+      302,
+      65,
+      504,
+      420
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/bedroom.webp",
+    "page": 12,
+    "caption": "Bedroom visualization",
+    "group": "Design views",
+    "width": 606,
+    "height": 521,
+    "crop_512": [
+      387,
+      360,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/entry-court.webp",
+    "page": 13,
+    "caption": "Ground floor courtyard",
+    "group": "Design views",
+    "width": 1134,
+    "height": 631,
+    "crop_512": [
+      278,
+      139,
+      512,
+      323
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/entry-hall.webp",
+    "page": 13,
+    "caption": "Entrance hall",
+    "group": "Design views",
+    "width": 1134,
+    "height": 613,
+    "crop_512": [
+      278,
+      333,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/pooja.webp",
+    "page": 14,
+    "caption": "First-floor pooja space",
+    "group": "Design views",
+    "width": 926,
+    "height": 1138,
+    "crop_512": [
+      24,
+      76,
+      215,
+      408
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/kitchen.webp",
+    "page": 14,
+    "caption": "Sage-green kitchen",
+    "group": "Design views",
+    "width": 964,
+    "height": 596,
+    "crop_512": [
+      313,
+      0,
+      512,
+      174
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/family-living.webp",
+    "page": 14,
+    "caption": "Family living area",
+    "group": "Design views",
+    "width": 833,
+    "height": 525,
+    "crop_512": [
+      242,
+      182,
+      414,
+      335
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/second-floor-rooms.webp",
+    "page": 15,
+    "caption": "Second-floor rooms and finishes",
+    "group": "Design views",
+    "width": 1381,
+    "height": 1754,
+    "crop_512": [
+      0,
+      0,
+      285,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/floor-plans.webp",
+    "page": 12,
+    "caption": "Ground, first and second floor plans",
+    "group": "Plans & technical drawings",
+    "width": 1231,
+    "height": 1754,
+    "crop_512": [
+      0,
+      0,
+      254,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/theme-moodboard.webp",
+    "page": 13,
+    "caption": "Theme mood board and palette",
+    "group": "Materials & concept",
+    "width": 1313,
+    "height": 877,
+    "crop_512": [
+      0,
+      0,
+      271,
+      256
+    ]
+  },
+  {
+    "path": "assets/projects/verdant-abode/portfolio-p12.webp",
+    "page": 12,
+    "caption": "Original planning and design challenge sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/verdant-abode/portfolio-p13.webp",
+    "page": 13,
+    "caption": "Original ground-floor and material sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/verdant-abode/portfolio-p14.webp",
+    "page": 14,
+    "caption": "Original first-floor sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/verdant-abode/portfolio-p15.webp",
+    "page": 15,
+    "caption": "Original second-floor sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/dining-kitchen.webp",
+    "page": 16,
+    "caption": "Dining and kitchen interior",
+    "group": "Design views",
+    "width": 2000,
+    "height": 917,
+    "crop_512": [
+      0,
+      180,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/tv-unit.webp",
+    "page": 17,
+    "caption": "Living room television unit",
+    "group": "Design views",
+    "width": 833,
+    "height": 1754,
+    "crop_512": [
+      340,
+      0,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/child-bedroom.webp",
+    "page": 17,
+    "caption": "Children’s bedroom",
+    "group": "Design views",
+    "width": 829,
+    "height": 743,
+    "crop_512": [
+      0,
+      295,
+      171,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/bar-unit.webp",
+    "page": 18,
+    "caption": "Custom curved bar unit",
+    "group": "Design views",
+    "width": 843,
+    "height": 1110,
+    "crop_512": [
+      20,
+      49,
+      194,
+      373
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/bedroom.webp",
+    "page": 18,
+    "caption": "Bedroom visualization",
+    "group": "Design views",
+    "width": 581,
+    "height": 569,
+    "crop_512": [
+      217,
+      0,
+      337,
+      166
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/child-room.webp",
+    "page": 18,
+    "caption": "Children’s room",
+    "group": "Design views",
+    "width": 824,
+    "height": 569,
+    "crop_512": [
+      342,
+      0,
+      512,
+      166
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/dining-wall.webp",
+    "page": 18,
+    "caption": "Dining area botanical wall",
+    "group": "Design views",
+    "width": 896,
+    "height": 576,
+    "crop_512": [
+      217,
+      172,
+      402,
+      340
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/kitchen.webp",
+    "page": 18,
+    "caption": "Kitchen visualization",
+    "group": "Design views",
+    "width": 848,
+    "height": 569,
+    "crop_512": [
+      217,
+      346,
+      392,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/floor-plan.webp",
+    "page": 17,
+    "caption": "Apartment floor plan",
+    "group": "Plans & technical drawings",
+    "width": 1139,
+    "height": 976,
+    "crop_512": [
+      0,
+      0,
+      235,
+      285
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/material-board.webp",
+    "page": 17,
+    "caption": "Material mood board",
+    "group": "Materials & concept",
+    "width": 577,
+    "height": 757,
+    "crop_512": [
+      219,
+      291,
+      338,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/portfolio-p17.webp",
+    "page": 17,
+    "caption": "Original plan and material palette sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/jayabheri-residence/portfolio-p18.webp",
+    "page": 18,
+    "caption": "Original interior and execution sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/uppal-stadium/executive-office.webp",
+    "page": 19,
+    "caption": "Executive office interior",
+    "group": "Design views",
+    "width": 2000,
+    "height": 914,
+    "crop_512": [
+      0,
+      181,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/box-room-f4.webp",
+    "page": 20,
+    "caption": "Box Room F4",
+    "group": "Design views",
+    "width": 1502,
+    "height": 832,
+    "crop_512": [
+      0,
+      0,
+      310,
+      243
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/stadium-facing-office.webp",
+    "page": 20,
+    "caption": "Office facing the stadium",
+    "group": "Design views",
+    "width": 1502,
+    "height": 836,
+    "crop_512": [
+      0,
+      268,
+      310,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/office-detail.webp",
+    "page": 20,
+    "caption": "Executive office detail",
+    "group": "Design views",
+    "width": 935,
+    "height": 1682,
+    "crop_512": [
+      319,
+      0,
+      512,
+      491
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/administration.webp",
+    "page": 21,
+    "caption": "Administration room workstations",
+    "group": "Design views",
+    "width": 2000,
+    "height": 820,
+    "crop_512": [
+      0,
+      0,
+      512,
+      297
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/administration-2.webp",
+    "page": 21,
+    "caption": "Administration room perspective",
+    "group": "Design views",
+    "width": 1236,
+    "height": 675,
+    "crop_512": [
+      0,
+      315,
+      255,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/administration-3.webp",
+    "page": 21,
+    "caption": "Administration room perspective",
+    "group": "Design views",
+    "width": 1192,
+    "height": 675,
+    "crop_512": [
+      266,
+      315,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/uppal-stadium/portfolio-p20.webp",
+    "page": 20,
+    "caption": "Original Box Room F4 sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/uppal-stadium/portfolio-p21.webp",
+    "page": 21,
+    "caption": "Original administration room sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/gopuram-study.webp",
+    "page": 22,
+    "caption": "Gopuram documentation and elevation overlay",
+    "group": "Site documentation",
+    "width": 803,
+    "height": 1755,
+    "crop_512": [
+      68,
+      0,
+      234,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/temple-photograph.webp",
+    "page": 24,
+    "caption": "Temple site photograph",
+    "group": "Site documentation",
+    "width": 456,
+    "height": 596,
+    "crop_512": [
+      32,
+      86,
+      126,
+      260
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/stone-detail.webp",
+    "page": 24,
+    "caption": "Architectural stone detail photograph",
+    "group": "Site documentation",
+    "width": 450,
+    "height": 596,
+    "crop_512": [
+      320,
+      86,
+      413,
+      260
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/road-hierarchy.webp",
+    "page": 23,
+    "caption": "Road hierarchy mapping",
+    "group": "Plans & technical drawings",
+    "width": 809,
+    "height": 1093,
+    "crop_512": [
+      0,
+      181,
+      167,
+      500
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/temple-mapping.webp",
+    "page": 23,
+    "caption": "Temple precinct mapping",
+    "group": "Plans & technical drawings",
+    "width": 756,
+    "height": 1093,
+    "crop_512": [
+      170,
+      181,
+      326,
+      500
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/gopuram-elevation.webp",
+    "page": 23,
+    "caption": "Measured gopuram elevation drawing",
+    "group": "Plans & technical drawings",
+    "width": 892,
+    "height": 1754,
+    "crop_512": [
+      328,
+      0,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/temple-section.webp",
+    "page": 24,
+    "caption": "Temple longitudinal section",
+    "group": "Plans & technical drawings",
+    "width": 2000,
+    "height": 671,
+    "crop_512": [
+      0,
+      269,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/portfolio-p22.webp",
+    "page": 22,
+    "caption": "Original internship introduction sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1418,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/portfolio-p23.webp",
+    "page": 23,
+    "caption": "Original mapping and elevation sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/mangalagiri-temple-town/portfolio-p24.webp",
+    "page": 24,
+    "caption": "Original research and section sheet",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/marine-research-center/campus-view.webp",
+    "page": 25,
+    "caption": "Campus exterior perspective",
+    "group": "Design views",
+    "width": 2000,
+    "height": 797,
+    "crop_512": [
+      83,
+      270,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/marine-research-center/masterplan.webp",
+    "page": 26,
+    "caption": "Master plan and landscape organization",
+    "group": "Plans & technical drawings",
+    "width": 901,
+    "height": 1370,
+    "crop_512": [
+      67,
+      0,
+      253,
+      400
+    ]
+  },
+  {
+    "path": "assets/projects/marine-research-center/design-development.webp",
+    "page": 26,
+    "caption": "Design development sequence",
+    "group": "Materials & concept",
+    "width": 325,
+    "height": 1367,
+    "crop_512": [
+      0,
+      0,
+      67,
+      399
+    ]
+  },
+  {
+    "path": "assets/projects/marine-research-center/research-planning.webp",
+    "page": 26,
+    "caption": "Research building planning, elevations and studies",
+    "group": "Plans & technical drawings",
+    "width": 1245,
+    "height": 1339,
+    "crop_512": [
+      255,
+      0,
+      512,
+      391
+    ]
+  },
+  {
+    "path": "assets/projects/marine-research-center/museum-planning.webp",
+    "page": 27,
+    "caption": "Original thesis board: planning, sections and museum studies",
+    "group": "Plans & technical drawings",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/marine-research-center/facade-planning.webp",
+    "page": 28,
+    "caption": "Original thesis board: plans, elevations and façade studies",
+    "group": "Plans & technical drawings",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/marine-research-center/campus-street.webp",
+    "page": 28,
+    "caption": "Campus street perspective",
+    "group": "Design views",
+    "width": 996,
+    "height": 500,
+    "crop_512": [
+      257,
+      331,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/projects/marine-research-center/portfolio-p26.webp",
+    "page": 26,
+    "caption": "Original thesis master plan and research board",
+    "group": "Source portfolio sheets",
+    "width": 2000,
+    "height": 1414,
+    "crop_512": null
+  },
+  {
+    "path": "assets/projects/profile/portrait.webp",
+    "page": 2,
+    "caption": "Portfolio profile photograph",
+    "group": "Profile",
+    "width": 416,
+    "height": 494,
+    "crop_512": [
+      13,
+      31,
+      99,
+      175
+    ]
+  }
+]
